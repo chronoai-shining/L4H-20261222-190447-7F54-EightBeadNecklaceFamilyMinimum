@@ -12,19 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "1ab6914225756b2f3d30591cc249700bb3839a2cbadf57d008e025139cf3e283",
-      "source": {
-        "revision": "035e05bca69100781cde831e52aea9e2aa2aaae8",
-        "path": "README.md",
-        "sha256": "a35d1ba4b48da80e1029fc9912de69db879d83778d2a66fe2ae9ca9f63b6b87a",
-        "authors": [
-          "Laszlo Csirmaz",
-          "Elod P. Csirmaz"
-        ],
-        "locator": "Page 25, Section 8, opening paragraph, third sentence, the value obtained in Section 8.3 for the necklace on eight beads",
-        "prior_credit": "Laszlo Csirmaz and Elod P. Csirmaz show in Section 8.3 of the selected edition that the minimum of formula (22) over the weights is attained at an interior point, that interior minimizers satisfy system (23), and that for two weights this system has the unique solution four fifths and one fifth, with Ingleton value the logarithm of four fifths."
-      },
       "reading": {
         "en": {
           "statement": "In the family of Section 8.1 with $n=4$ and $k=2$, the member with $p_0=\\frac{1}{10}$ and $p_1=\\frac{1}{40}$ has the $4$-necklace distribution as its $(a,b)$ marginal and Ingleton value $\\square(abcd)=\\log\\frac45$, and every member with $p_0,p_1\\ge 0$ and $p_0+p_1=\\frac18$ has $\\square(abcd)\\ge\\log\\frac45$.",
@@ -36,7 +23,44 @@
           "title": "八珠项链分布辅助变量族的最优成员",
           "value": "证明将确认该版本猜想为八珠项链分布 Ingleton 得分的值确实可以取到，且该族中没有其他成员比它更小，从而该猜想归结为对所有辅助变量的相应下界。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "Weights with a zero entry are included: the weights one eighth and zero give Ingleton value zero, and the weights zero and one eighth give twice the logarithm of two, both above the logarithm of four fifths.",
+        "correspondence": {
+          "conclusion": "The first law has the necklace law on eight beads as its marginal on the first two coordinates, its Ingleton value is the logarithm of four fifths, and every law of the family with half size two has Ingleton value at least the logarithm of four fifths.",
+          "correspondence": "The weights one tenth and one fortieth are the scaled weights four fifths and one fifth of Section 8.3 divided by eight, the scaling factor twice the size. The value is in natural logarithm units, the convention of Section 2 for this computation, and Section 8.3 gives it as about minus 0.223143 nats. The lower bound over the family expresses that this value is the minimum of formula (22) for two weights, as Section 8.3 proves; the family file also defines formula (22), which this target does not use.",
+          "definitions": "The definitions are those of the target for Sections 8.1 and 8.2: entropyOfMap, mutualInfoOf, condMutualInfoOf and ingletonValue give the Ingleton expression in natural logarithm units, necklaceLaw gives the necklace distribution, IsExtensionOf describes joint laws with a given marginal on the first two coordinates, and familyOffset and familyLaw give the family of Section 8.1.",
+          "hypotheses": "The family law of Section 8.1 is taken with half size two, first with the weights one tenth and one fortieth and then with any two nonnegative weights summing to one eighth.",
+          "reviewer": "site-review-V1GkfcsWmkhTocF_Obb3iLTCw0f_tIDD3BHd4A3Dofo",
+          "scope": "The necklace distribution on eight beads and the members of the Section 8.1 family with two weights.",
+          "source_statement": "Page 25, Section 8, opening paragraph, third sentence, the value obtained in Section 8.3 for the necklace on eight beads: the value log(4/5) obtained below"
+        },
+        "dependencies": "Mathlib with file-scope definitions entropyOfMap, mutualInfoOf, condMutualInfoOf, ingletonValue, necklaceLaw, IsExtensionOf, familyOffset, familyLaw, extendWeights and familyObjective, written out in the target file.",
+        "domains": "The weights are pairs of real numbers, nonnegative and summing to one eighth, and all four coordinates range over the residues modulo four.",
+        "evidence": {
+          "audit_sha256": "80cdbe38b21b6bb47dec8928b2f5988dc3a8bed4c46b5b467fbb450a8a3d059e",
+          "owner_pull_request": 1,
+          "proposal_sha256": "63c73cfe1d6ea2fe66e8d9437670f7b1c8fb501c53763c768809765d06622188"
+        },
+        "nonvacuity": "The special weights are nonnegative and sum to one eighth, so the third conjunct applies to them and its bound is attained. The value is negative, so the bound does not follow from the nonnegativity of the conditional terms, and it exceeds minus the logarithm of two, the elementary lower bound noted after formula (2).",
+        "preparer": "site-publication-035e05bca69100781cde831e52aea9e2aa2aaae8",
+        "reviewer": "site-review-V1GkfcsWmkhTocF_Obb3iLTCw0f_tIDD3BHd4A3Dofo",
+        "source_sha256": "a35d1ba4b48da80e1029fc9912de69db879d83778d2a66fe2ae9ca9f63b6b87a",
+        "target_digest": "1ab6914225756b2f3d30591cc249700bb3839a2cbadf57d008e025139cf3e283"
+      },
+      "source": {
+        "authors": [
+          "Laszlo Csirmaz",
+          "Elod P. Csirmaz"
+        ],
+        "locator": "Page 25, Section 8, opening paragraph, third sentence, the value obtained in Section 8.3 for the necklace on eight beads",
+        "path": "README.md",
+        "prior_credit": "Laszlo Csirmaz and Elod P. Csirmaz show in Section 8.3 of the selected edition that the minimum of formula (22) over the weights is attained at an interior point, that interior minimizers satisfy system (23), and that for two weights this system has the unique solution four fifths and one fifth, with Ingleton value the logarithm of four fifths.",
+        "revision": "035e05bca69100781cde831e52aea9e2aa2aaae8",
+        "sha256": "a35d1ba4b48da80e1029fc9912de69db879d83778d2a66fe2ae9ca9f63b6b87a"
+      },
+      "state": "ready",
+      "target_digest": "1ab6914225756b2f3d30591cc249700bb3839a2cbadf57d008e025139cf3e283"
     }
   }
 }
