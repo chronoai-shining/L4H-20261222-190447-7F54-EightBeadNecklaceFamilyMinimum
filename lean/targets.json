@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261222-190447-7F54-EightBeadNecklaceFamilyMinimum",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "1ab6914225756b2f3d30591cc249700bb3839a2cbadf57d008e025139cf3e283",
+      "source": {
+        "revision": "035e05bca69100781cde831e52aea9e2aa2aaae8",
+        "path": "README.md",
+        "sha256": "a35d1ba4b48da80e1029fc9912de69db879d83778d2a66fe2ae9ca9f63b6b87a",
+        "authors": [
+          "Laszlo Csirmaz",
+          "Elod P. Csirmaz"
+        ],
+        "locator": "Page 25, Section 8, opening paragraph, third sentence, the value obtained in Section 8.3 for the necklace on eight beads",
+        "prior_credit": "Laszlo Csirmaz and Elod P. Csirmaz show in Section 8.3 of the selected edition that the minimum of formula (22) over the weights is attained at an interior point, that interior minimizers satisfy system (23), and that for two weights this system has the unique solution four fifths and one fifth, with Ingleton value the logarithm of four fifths."
+      },
+      "reading": {
+        "en": {
+          "statement": "In the family of Section 8.1 with $n=4$ and $k=2$, the member with $p_0=\\frac{1}{10}$ and $p_1=\\frac{1}{40}$ has the $4$-necklace distribution as its $(a,b)$ marginal and Ingleton value $\\square(abcd)=\\log\\frac45$, and every member with $p_0,p_1\\ge 0$ and $p_0+p_1=\\frac18$ has $\\square(abcd)\\ge\\log\\frac45$.",
+          "title": "Best member of the auxiliary family for the necklace on eight beads",
+          "value": "A proof certifies that the value the edition conjectures to be the Ingleton score of the necklace on eight beads is attained and that no other member of the family improves on it, so that the conjecture reduces to the matching lower bound over all auxiliary variables."
+        },
+        "zh": {
+          "statement": "在 $n=4$、$k=2$ 时第 8.1 节的族中，取 $p_0=\\frac{1}{10}$、$p_1=\\frac{1}{40}$ 的成员其 $(a,b)$ 边缘分布为 $4$-项链分布，且 Ingleton 值为 $\\square(abcd)=\\log\\frac45$；并且每个满足 $p_0,p_1\\ge 0$、$p_0+p_1=\\frac18$ 的成员都有 $\\square(abcd)\\ge\\log\\frac45$。",
+          "title": "八珠项链分布辅助变量族的最优成员",
+          "value": "证明将确认该版本猜想为八珠项链分布 Ingleton 得分的值确实可以取到，且该族中没有其他成员比它更小，从而该猜想归结为对所有辅助变量的相应下界。"
+        }
+      }
+    }
+  }
 }
